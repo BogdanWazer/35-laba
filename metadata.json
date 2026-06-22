@@ -1,0 +1,6 @@
+{
+  "name": "Персональний Цифровий Хаб",
+  "description": "Сучасний персональний простір з органайзером, нотатками, таймером фокусу, полотном для малювання та калькулятором.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
